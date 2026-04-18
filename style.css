@@ -1526,7 +1526,14 @@ section {
     .section-inner { padding: 0 2rem; }
     .footer-inner { padding: 0 2rem; }
 }
-.avatar-wrapper
- {
+/* Laptop only */
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+  .avatar-wrapper {
     height: 501px;
+  }
+}
+@media screen and (min-width: 1024px) and (max-width: 1366px) {
+  .avatar-wrapper {
+    height: 501px;
+  }
 }
