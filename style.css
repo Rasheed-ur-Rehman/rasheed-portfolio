@@ -1537,3 +1537,9 @@ section {
     height: 501px;
   }
 }
+@media screen and (max-width: 767px) {
+  .avatar-img {
+    width: 90% !important;
+    height: 110% !important;
+  }
+}
