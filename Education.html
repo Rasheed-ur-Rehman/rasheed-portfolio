@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Rasheed Ur Rehman</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Rasheed Ur Rehman | Full Stack Developer & Software Engineer">
+    <meta name="description" content="I am Rasheed Ur Rehman, a professional Full Stack Developer from Pakistan. I specialize in React, Next.js, Node.js, Laravel, Shopify, and WordPress development.">
+    <meta name="keywords" content="Rasheed Ur Rehman, Full Stack Developer, Web Developer Pakistan, React Developer, Next.js, Node.js, Laravel, Shopify Expert, WordPress Developer">
+    <meta name="author" content="Rasheed Ur Rehman">
+    <link rel="canonical" href="https://rasheedurrehman.me/">
+    
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rasheedurrehman.me/">
+    <meta property="og:title" content="Rasheed Ur Rehman | Full Stack Developer">
+    <meta property="og:description" content="Portfolio of Rasheed Ur Rehman - Expert Full Stack Developer creating stunning web applications, Shopify stores, and enterprise solutions.">
+    <meta property="og:image" content="profile.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://rasheedurrehman.me/">
+    <meta property="twitter:title" content="Rasheed Ur Rehman | Full Stack Developer">
+    <meta property="twitter:description" content="Expert Full Stack Developer specializing in React, Next.js, Node.js, and Shopify.">
+    <meta property="twitter:image" content="profile.png">
+    
+    <!-- Google Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rasheed Ur Rehman",
+      "alternateName": "Rasheed Rehman",
+      "url": "https://rasheedurrehman.me/",
+      "image": "profile.png",
+      "jobTitle": "Full Stack Developer & Software Engineer",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Karachi",
+        "addressCountry": "Pakistan"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/rasheed-ur-rehman-594275141",
+        "https://wa.me/923485496769"
+      ]
+    }
+    </script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            border: none;
+            outline: none;
+            scroll-behavior: smooth;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        :root {
+            --bg-color: #080808;
+            --second-bg-color: #131313;
+            --text-color: #fff;
+            --main-color: #00eeff;
+            --glass-border: rgba(255,255,255,0.12);
+            --header-bg: rgba(10,10,10,0.85);
+        }
+        
+        body {
+            background: var(--bg-color);
+            color: var(--text-color);
+        }
+        
+        html {
+            font-size: 62.5%;
+            overflow-x: hidden;
+        }
+        
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--bg-color);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--main-color);
+            border-radius: 10px;
+        }
+        
+        /* HEADER */
+        .header {
+            position: fixed;
+            top: 20px;
+            left: 0;
+            width: 100%;
+            padding: 0 2%;
+            display: flex;
+            justify-content: center;
+            z-index: 1000;
+            animation: slideDown 0.8s ease forwards;
+        }
+        
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header-pill {
+            background: var(--header-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(0,238,255,0.2);
+            width: 100%;
+            max-width: 1100px;
+            padding: 1.2rem 3rem;
+            border-radius: 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            transition: box-shadow 0.3s, border-color 0.3s;
+        }
+        
+        .header-pill:hover {
+            border-color: rgba(0,238,255,0.4);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.6), 0 0 15px rgba(0,238,255,0.1);
+        }
+        
+        .logo {
+            font-size: 2.2rem;
+            color: #fff;
+            font-weight: 700;
+        }
+        
+        .logo span {
+            color: var(--main-color);
+        }
+        
+        .navbar a {
+            font-size: 1.5rem;
+            color: rgba(255,255,255,0.8);
+            margin-left: 2.5rem;
+            font-weight: 500;
+            transition: color .3s;
+            position: relative;
+        }
+        
+        .navbar a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--main-color);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        
+        .navbar a:hover::after,
+        .navbar a.active::after {
+            width: 100%;
+        }
+        
+        .navbar a:hover,
+        .navbar a.active {
+            color: var(--main-color);
+        }
+        
+        #menu-icon {
+            font-size: 2.8rem;
+            color: #fff;
+            display: none;
+            cursor: pointer;
+            transition: color 0.3s, transform 0.3s;
+        }
+        
+        #menu-icon:hover {
+            color: var(--main-color);
+        }
+        
+        /* EDUCATION SECTION */
+        .education {
+            padding: 12rem 9% 5rem;
+            min-height: 100vh;
+            animation: fadeIn 0.8s ease 0.3s both;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .heading {
+            text-align: center;
+            font-size: 4.5rem;
+            margin-bottom: 5rem;
+        }
+        
+        .heading span {
+            color: var(--main-color);
+        }
+        
+        .timeline-items {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            position: relative;
+        }
+        
+        .timeline-items::before {
+            content: '';
+            position: absolute;
+            width: 3px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--main-color), rgba(0,238,255,0.2), var(--main-color));
+            left: calc(50% - 1.5px);
+            border-radius: 3px;
+        }
+        
+        .timeline-item {
+            margin-bottom: 50px;
+            width: 100%;
+            position: relative;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            padding-right: calc(50% + 30px);
+            text-align: right;
+        }
+        
+        .timeline-item:nth-child(even) {
+            padding-left: calc(50% + 30px);
+        }
+        
+        .timeline-dot {
+            height: 22px;
+            width: 22px;
+            background: var(--main-color);
+            box-shadow: 0 0 20px var(--main-color), 0 0 40px rgba(0,238,255,0.3);
+            position: absolute;
+            left: calc(50% - 11px);
+            border-radius: 50%;
+            top: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            z-index: 2;
+        }
+        
+        .timeline-item:hover .timeline-dot {
+            transform: scale(1.4);
+            box-shadow: 0 0 30px var(--main-color), 0 0 60px rgba(0,238,255,0.5);
+        }
+        
+        .timeline-content {
+            background: var(--second-bg-color);
+            padding: 3rem;
+            border-radius: 2rem;
+            border: 1px solid var(--glass-border);
+            transition: all 0.4s ease;
+            position: relative;
+            backdrop-filter: blur(4px);
+        }
+        
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--main-color), transparent);
+            border-radius: 2rem 2rem 0 0;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .timeline-content:hover::before {
+            opacity: 1;
+        }
+        
+        .timeline-content:hover {
+            border-color: var(--main-color);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,238,255,0.12);
+        }
+        
+        .timeline-date {
+            font-size: 2rem;
+            color: var(--main-color);
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+        
+        .timeline-content h3 {
+            font-size: 2.2rem;
+            margin-bottom: 0.8rem;
+            color: #fff;
+        }
+        
+        .timeline-content .institution {
+            font-size: 1.6rem;
+            color: var(--main-color);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+        
+        .timeline-content p {
+            font-size: 1.5rem;
+            line-height: 1.7;
+            color: #ccc;
+        }
+        
+        .timeline-content .badge {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.4rem 1.2rem;
+            background: rgba(0,238,255,0.1);
+            border: 1px solid rgba(0,238,255,0.3);
+            border-radius: 50px;
+            font-size: 1.2rem;
+            color: var(--main-color);
+        }
+        
+        /* FOOTER */
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 9%;
+            background: var(--second-bg-color);
+            font-size: 1.4rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .footer p {
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .footer a {
+            color: var(--main-color);
+            transition: color 0.3s;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 768px) {
+            html {
+                font-size: 55%;
+            }
+            
+            .header {
+                top: 12px;
+                padding: 0 3%;
+            }
+            
+            .header-pill {
+                padding: 1.2rem 2rem;
+                border-radius: 20px;
+            }
+            
+            #menu-icon {
+                display: block;
+            }
+            
+            .navbar {
+                position: absolute;
+                top: calc(100% + 8px);
+                left: 0;
+                width: 100%;
+                background: rgba(8,8,8,0.98);
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                border: 1px solid rgba(0,238,255,0.2);
+                border-radius: 16px;
+                display: flex;
+                flex-direction: column;
+                padding: 0 2rem;
+                max-height: 0;
+                overflow: hidden;
+                opacity: 0;
+                pointer-events: none;
+                transition: max-height 0.4s ease, opacity 0.3s ease, padding 0.3s ease;
+                box-shadow: 0 15px 40px rgba(0,0,0,0.8);
+                z-index: 100;
+            }
+            
+            .navbar.active {
+                max-height: 400px;
+                opacity: 1;
+                pointer-events: all;
+                padding: 1.5rem 2rem;
+            }
+            
+            .navbar a {
+                margin: 0;
+                padding: 1.3rem 0.5rem;
+                font-size: 1.8rem;
+                margin-left: 0;
+                border-bottom: 1px solid rgba(255,255,255,0.05);
+                transition: color 0.3s, padding-left 0.3s;
+            }
+            
+            .navbar a:last-child {
+                border-bottom: none;
+            }
+            
+            .navbar a::after {
+                display: none;
+            }
+            
+            .navbar a:hover,
+            .navbar a.active {
+                padding-left: 1rem;
+            }
+            
+            .education {
+                padding: 10rem 5% 4rem;
+            }
+            
+            .heading {
+                font-size: 3.5rem;
+                margin-bottom: 3rem;
+            }
+            
+            .timeline-items::before {
+                left: 7px;
+            }
+            
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                padding-left: 35px;
+                padding-right: 0;
+                text-align: left;
+            }
+            
+            .timeline-dot {
+                left: -2px;
+            }
+            
+            .timeline-content {
+                padding: 2rem;
+            }
+            
+            .timeline-date {
+                font-size: 1.8rem;
+            }
+            
+            .timeline-content h3 {
+                font-size: 2rem;
+            }
+            
+            .footer {
+                padding: 2rem 5%;
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            html {
+                font-size: 50%;
+            }
+            
+            .timeline-content {
+                padding: 1.8rem;
+            }
+        }
+        
+        /* Animation for timeline items on scroll */
+        .timeline-item {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-pill">
+            <a href="index.html" class="logo">Rasheed<span>.</span></a>
+            <nav class="navbar">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="educational.html" class="active">Education</a>
+                <a href="index.html#portfolio">Projects</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+            <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </div>
+    </header>
+
+    <section class="education">
+        <h2 class="heading">My <span>Education</span></h2>
+        <div class="timeline-items">
+   <!-- BS Computer Science - FUUAST Karachi -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2017 - 2021</div>
+                    <h3>BS Computer Science (BSCS)</h3>
+                    <div class="institution">Federal Urdu University of Arts, Science & Technology (FUUAST), Karachi</div>
+                    <p>Bachelor's degree in Computer Science with focus on programming, data structures, algorithms, database systems, and software engineering principles.</p>
+                    <span class="badge">CGPA: 2.96/4.0</span>
+                </div>
+            </div>
+
+            <!-- Software Engineering - APTECH Karachi -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2017 - 2019</div>
+                    <h3>Software Engineering</h3>
+                    <div class="institution">APTECH Computer Education, Karachi</div>
+                    <p>Professional Software Engineering diploma program focusing on industry-standard development practices, advanced programming concepts, and enterprise application development.</p>
+                    <span class="badge">Specialization: Full Stack Development</span>
+                </div>
+            </div>
+
+         
+
+            <!-- FSC Pre-Engineering - Pamir Public School Garam Chashma -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2014 - 2016</div>
+                    <h3>F.Sc. Pre-Engineering</h3>
+                    <div class="institution">Pamir Public School and College, Garam Chashma, Chitral</div>
+                    <p>Higher Secondary Education with Pre-Engineering major, studying Physics, Chemistry, and Mathematics. Developed strong analytical and problem-solving skills.</p>
+                    <span class="badge">Grade: B</span>
+                </div>
+            </div>
+
+            <!-- Matric Science - Injugan Ideal Public School Garam Chashma -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">2002 - 2013</div>
+                    <h3>Matriculation (Science Group)</h3>
+                    <div class="institution">Injugan Ideal Public School and College, Garam Chashma, Chitral</div>
+                    <p>Secondary School Certificate with Science group. Subjects included Biology, Physics, Chemistry, and Mathematics. Foundation for higher education in technology.</p>
+                    <span class="badge">Grade: B</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2024 by Rasheed Ur Rehman | All Rights Reserved.</p>
+        <p>Designed with <i class="fa-solid fa-heart" style="color: #00eeff;"></i> for excellence</p>
+    </footer>
+
+    <script>
+        // MENU TOGGLE - Mobile responsive
+        const menuIcon = document.querySelector('#menu-icon');
+        const navbar = document.querySelector('.navbar');
+
+        if (menuIcon) {
+            menuIcon.addEventListener('click', (e) => {
+                e.stopPropagation();
+                menuIcon.classList.toggle('fa-xmark');
+                menuIcon.classList.toggle('fa-bars');
+                navbar.classList.toggle('active');
+            });
+        }
+
+        // Close menu when link clicked
+        if (navbar) {
+            navbar.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (menuIcon) {
+                        menuIcon.classList.remove('fa-xmark');
+                        menuIcon.classList.add('fa-bars');
+                    }
+                    navbar.classList.remove('active');
+                });
+            });
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (menuIcon && navbar && !menuIcon.contains(e.target) && !navbar.contains(e.target)) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+                navbar.classList.remove('active');
+            }
+        });
+
+        // SCROLL REVEAL ANIMATION for timeline items
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        
+        const observerOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        timelineItems.forEach(item => {
+            observer.observe(item);
+        });
+        
+        // Set active nav link based on current page
+        const currentLocation = window.location.pathname.split('/').pop();
+        const navLinks = document.querySelectorAll('.navbar a');
+        
+        navLinks.forEach(link => {
+            const href = link.getAttribute('href');
+            if (href === 'educational.html' || (currentLocation === 'educational.html' && href === 'educational.html')) {
+                link.classList.add('active');
+            } else if (currentLocation === '' || currentLocation === 'index.html') {
+                if (href === 'index.html#home') {
+                    link.classList.add('active');
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
