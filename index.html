@@ -2,439 +2,738 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Rasheed Ur Rehman | Full Stack Architect</title>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="rasheedurrehman.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="rasheedurrehman.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rasheed Ur Rehman — Full Stack Architect</title>
+    <link rel="icon" type="image/png" href="rasheedurrehman.png">
     <link rel="apple-touch-icon" href="rasheedurrehman.png">
-    <link rel="shortcut icon" href="rasheedurrehman.png">
-    
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-    <header class="header">
-        <div class="header-pill">
-            <div class="logo-wrapper">
-                <a href="#" class="logo">Rasheed<span>.</span></a>
-            </div>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
 
-            <nav class="navbar">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#portfolio">Projects</a>
-                <a href="#services">Services</a>
-                <a href="Education.html">Education</a>
-                <a href="#certificates">Certificates</a>
-                <a href="#contact">Contact</a>
+    <!-- NOISE OVERLAY -->
+    <div class="noise-overlay"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#home" class="logo">
+                <span class="logo-mark">R</span>
+                <span class="logo-text">Rasheed<em>.</em></span>
+            </a>
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active" data-text="Home">Home</a>
+                <a href="#about" class="nav-link" data-text="About">About</a>
+                <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
+                <a href="#portfolio" class="nav-link" data-text="Projects">Projects</a>
+                <a href="Education.html" class="nav-link" data-text="Projects">Education</a>
+                <a href="#services" class="nav-link" data-text="Services">Services</a>
+                <a href="#certificates" class="nav-link" data-text="Certs">Certs</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
             </nav>
-
-            <div class="header-right">
-                <a href="#contact" class="get-started-btn">Hire Me</a>
-                <i class="fa-solid fa-bars" id="menu-icon"></i>
+            <div class="header-actions">
+                <a href="#contact" class="hire-btn">
+                    <span>Hire Me</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
             </div>
         </div>
     </header>
 
-    <!-- HOME SECTION -->
+    <!-- ==================== HOME ==================== -->
     <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Rasheed Ur Rehman</h1>
-            <h3>And I'm a <span style="color: var(--main-color);">Full Stack Developer</span></h3>
-            <p>I build scalable web applications, custom Shopify stores, WordPress solutions, and high-performance React/Next.js platforms. 6+ years of experience delivering enterprise-grade digital products.</p>
-            <div class="social-media">
-                <a href="https://wa.me/+923485496769"><i class="fa-brands fa-whatsapp"></i></a>
-                <a href="https://pk.linkedin.com/in/rasheed-ur-rehman-594275141"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://github.com/Rasheed-ur-Rehman"><i class="fa-brands fa-github"></i></a>
+        <div class="home-bg-grid"></div>
+        <div class="home-glow home-glow-1"></div>
+        <div class="home-glow home-glow-2"></div>
+
+        <div class="home-inner">
+            <div class="home-content">
+                <div class="home-tag reveal-up delay-1">
+                    <span class="tag-dot"></span>
+                    Available for new projects
+                </div>
+                <h1 class="home-name reveal-up delay-2">
+                    Rasheed<br>Ur Rehman
+                </h1>
+                <div class="home-role reveal-up delay-3">
+                    <span class="role-line"></span>
+                    <p>Full Stack <strong>Architect</strong> &amp; Developer</p>
+                </div>
+                <p class="home-desc reveal-up delay-4">
+                    I build scalable web applications, custom Shopify stores, 
+                    WordPress solutions, and high-performance React/Next.js platforms.
+                    <strong>6+ years</strong> delivering enterprise-grade digital products.
+                </p>
+                <div class="home-ctas reveal-up delay-5">
+                    <a href="Rasheed_Ur_Rehman_Resume.pdf" class="btn-primary" target="_blank">
+                        <i class="fa-solid fa-download"></i>
+                        Download CV
+                    </a>
+                    <a href="#portfolio" class="btn-ghost">
+                        View Work
+                        <i class="fa-solid fa-arrow-down-long"></i>
+                    </a>
+                </div>
+                <div class="home-socials reveal-up delay-6">
+                    <a href="https://wa.me/+923485496769" class="social-link" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://pk.linkedin.com/in/rasheed-ur-rehman-594275141" class="social-link" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/Rasheed-ur-Rehman" class="social-link" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
             </div>
-            <a href="Rasheed_Ur_Rehman_Resume.pdf" class="btn" target="_blank" rel="noopener noreferrer">Download CV</a>
+
+            <div class="home-visual reveal-right delay-3">
+                <div class="avatar-wrapper">
+                    <div class="avatar-ring ring-1"></div>
+                    <div class="avatar-ring ring-2"></div>
+                    <div class="avatar-ring ring-3"></div>
+                    <img src="rasheedurrehman.png" alt="Rasheed Ur Rehman" class="avatar-img">
+                    <div class="avatar-badge">
+                        <i class="fa-solid fa-code"></i>
+                        <span>6+ Yrs</span>
+                    </div>
+                    <div class="avatar-stat stat-1">
+                        <strong>20+</strong>
+                        <span>Apps Built</span>
+                    </div>
+                    <div class="avatar-stat stat-2">
+                        <strong>100%</strong>
+                        <span>Client Sat.</span>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="home-img">
-            <img src="rasheedurrehman.png" alt="Rasheed Ur Rehman">
+
+        <div class="home-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
         </div>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- ==================== ABOUT ==================== -->
     <section class="about" id="about">
-        <div class="about-container reveal">
-            <div class="about-left">
-                <span class="pill-badge">Who I Am</span>
-                <h2 class="heading">About <span>Me</span></h2>
-            </div>
-            <div class="about-right">
-                <h3>Full Stack Developer & Technical Architect</h3>
-                <p>I'm Rasheed Ur Rehman, a passionate full-stack developer with expertise in React, Next.js, Node.js, Laravel, and Shopify. I've delivered 20+ production-grade applications including LMS platforms, e-commerce solutions, and enterprise POS systems. My focus is writing clean, maintainable code and creating seamless user experiences that drive business growth.</p>
-                <div class="about-btn-wrapper">
-                    <a href="#contact" class="btn">Let's Talk</a>
+        <div class="section-inner">
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="section-label reveal-up">About Me</div>
+                    <h2 class="section-heading reveal-up delay-1">
+                        Crafting digital<br>
+                        <em>experiences</em><br>
+                        that matter.
+                    </h2>
+                    <div class="about-stats reveal-up delay-2">
+                        <div class="stat-item">
+                            <strong>6+</strong>
+                            <span>Years Experience</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong>20+</strong>
+                            <span>Live Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <strong>∞</strong>
+                            <span>Lines of Code</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right reveal-up delay-2">
+                    <p class="about-text">
+                        I'm <strong>Rasheed Ur Rehman</strong>, a full-stack developer with expertise in React, Next.js, Node.js, Laravel, and Shopify. I've delivered 20+ production-grade applications including LMS platforms, e-commerce solutions, and enterprise POS systems.
+                    </p>
+                    <p class="about-text">
+                        My focus is writing clean, maintainable code and creating seamless user experiences that drive measurable business growth. I treat every project as an opportunity to push the boundaries of what the web can do.
+                    </p>
+                    <div class="about-tech-stack">
+                        <span class="tech-tag">React.js</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Laravel</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Shopify</span>
+                        <span class="tech-tag">WordPress</span>
+                        <span class="tech-tag">Firebase</span>
+                    </div>
+                    <a href="#contact" class="btn-primary mt-4">Let's Build Together <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SKILLS SECTION -->
+    <!-- ==================== SKILLS ==================== -->
     <section class="skills" id="skills">
-        <h2 class="heading reveal">Technical <span>Skills</span></h2>
-        <div class="skills-container reveal">
-            <div class="skill-box">
-                <div class="skill-bar">
-                    <div class="info"><span>HTML5</span><span>100%</span></div>
-                    <div class="bar"><span class="progress" data-width="100%"></span></div>
+        <div class="section-inner">
+            <div class="section-label reveal-up">Expertise</div>
+            <h2 class="section-heading reveal-up delay-1">Technical <em>Skills</em></h2>
+
+            <div class="skills-grid">
+                <!-- LEFT COLUMN -->
+                <div class="skills-col reveal-up delay-2">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5 / CSS3</span>
+                            <span class="skill-pct">100%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="100"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript / TypeScript</span>
+                            <span class="skill-pct">100%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="100"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">React.js</span>
+                            <span class="skill-pct">80%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="80"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Next.js</span>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Node.js / Express</span>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Tailwind CSS</span>
+                            <span class="skill-pct">100%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="100"></div></div>
+                    </div>
                 </div>
-                <div class="skill-bar">
-                    <div class="info"><span>CSS3 / Tailwind</span><span>100%</span></div>
-                    <div class="bar"><span class="progress" data-width="100%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>JavaScript / TypeScript</span><span>100%</span></div>
-                    <div class="bar"><span class="progress" data-width="100%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>React.js</span><span>80%</span></div>
-                    <div class="bar"><span class="progress" data-width="80%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>Next.js</span><span>90%</span></div>
-                    <div class="bar"><span class="progress" data-width="90%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>Node.js / Express</span><span>90%</span></div>
-                    <div class="bar"><span class="progress" data-width="90%"></span></div>
-                </div>
-            </div>
-            <div class="skill-box">
-                <div class="skill-bar">
-                    <div class="info"><span>PHP & Laravel</span><span>85%</span></div>
-                    <div class="bar"><span class="progress" data-width="85%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>MySQL / PostgreSQL</span><span>100%</span></div>
-                    <div class="bar"><span class="progress" data-width="100%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>Prisma ORM</span><span>95%</span></div>
-                    <div class="bar"><span class="progress" data-width="95%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>Firebase</span><span>100%</span></div>
-                    <div class="bar"><span class="progress" data-width="100%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>SEO / Google Console</span><span>100%</span></div>
-                    <div class="bar"><span class="progress" data-width="100%"></span></div>
-                </div>
-                <div class="skill-bar">
-                    <div class="info"><span>Shopify (Liquid)</span><span>90%</span></div>
-                    <div class="bar"><span class="progress" data-width="90%"></span></div>
+                <!-- RIGHT COLUMN -->
+                <div class="skills-col reveal-up delay-3">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">PHP &amp; Laravel</span>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">MySQL / PostgreSQL</span>
+                            <span class="skill-pct">100%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="100"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Prisma ORM</span>
+                            <span class="skill-pct">95%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="95"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Firebase</span>
+                            <span class="skill-pct">100%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="100"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Shopify (Liquid)</span>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">SEO / Google Console</span>
+                            <span class="skill-pct">100%</span>
+                        </div>
+                        <div class="skill-track"><div class="skill-fill" data-w="100"></div></div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SERVICES SECTION -->
+    <!-- ==================== SERVICES ==================== -->
     <section class="services" id="services">
-        <h2 class="heading reveal">My <span>Services</span></h2>
-        <div class="services-container reveal">
-            <div class="service-box">
-                <i class="fa-solid fa-code"></i>
-                <h3>Web Development</h3>
-                <p>Custom React, Next.js, and Laravel applications with modern architecture and best practices.</p>
-            </div>
-            <div class="service-box">
-                <i class="fa-brands fa-shopify"></i>
-                <h3>Shopify Development</h3>
-                <p>Custom Shopify themes, liquid coding, app integration, and headless commerce solutions.</p>
-            </div>
-            <div class="service-box">
-                <i class="fa-brands fa-wordpress"></i>
-                <h3>WordPress Solutions</h3>
-                <p>Custom themes, plugin development, and enterprise-level WordPress optimization.</p>
-            </div>
-            <div class="service-box">
-                <i class="fa-solid fa-mobile-screen-button"></i>
-                <h3>Responsive Design</h3>
-                <p>Pixel-perfect responsive websites that work flawlessly across all devices and browsers.</p>
+        <div class="section-inner">
+            <div class="section-label reveal-up">What I Do</div>
+            <h2 class="section-heading reveal-up delay-1">Services I <em>Offer</em></h2>
+
+            <div class="services-grid">
+                <div class="service-card reveal-up delay-1">
+                    <div class="service-num">01</div>
+                    <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Custom React, Next.js, and Laravel applications with modern architecture, clean code, and best practices built for scale.</p>
+                    <div class="service-tags">
+                        <span>React</span><span>Next.js</span><span>Laravel</span>
+                    </div>
+                    <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+
+                <div class="service-card reveal-up delay-2">
+                    <div class="service-num">02</div>
+                    <div class="service-icon"><i class="fa-brands fa-shopify"></i></div>
+                    <h3>Shopify Development</h3>
+                    <p>Custom Shopify themes, liquid coding, app integrations, and headless commerce solutions that convert visitors to customers.</p>
+                    <div class="service-tags">
+                        <span>Liquid</span><span>Headless</span><span>Custom Apps</span>
+                    </div>
+                    <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+
+                <div class="service-card reveal-up delay-3">
+                    <div class="service-num">03</div>
+                    <div class="service-icon"><i class="fa-brands fa-wordpress"></i></div>
+                    <h3>WordPress Solutions</h3>
+                    <p>Custom themes, plugin development, and enterprise-level WordPress optimization with performance and SEO at the core.</p>
+                    <div class="service-tags">
+                        <span>Themes</span><span>Plugins</span><span>WooCommerce</span>
+                    </div>
+                    <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
+
+                <div class="service-card reveal-up delay-4">
+                    <div class="service-num">04</div>
+                    <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>Responsive Design</h3>
+                    <p>Pixel-perfect responsive websites that work flawlessly across all devices — from ultra-wide monitors to the smallest phones.</p>
+                    <div class="service-tags">
+                        <span>Mobile-First</span><span>Cross-Browser</span><span>A11y</span>
+                    </div>
+                    <div class="service-arrow"><i class="fa-solid fa-arrow-up-right"></i></div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- PORTFOLIO SECTION - Latest Projects -->
+    <!-- ==================== PORTFOLIO ==================== -->
     <section class="portfolio" id="portfolio">
-        <h2 class="heading reveal">Latest Live <span>Projects</span></h2>
-        <div class="portfolio-container reveal">
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=Chartered+Tutor" alt="Chartered Tutor Academy">
-                <div class="portfolio-layer">
-                    <h4>Chartered Tutor Academy</h4>
-                    <p>React • Next.js • TypeScript</p>
-                    <a href="https://charteredtutoracademy.com/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <div class="section-inner">
+            <div class="section-label reveal-up">My Work</div>
+            <h2 class="section-heading reveal-up delay-1">Latest Live <em>Projects</em></h2>
+
+            <div class="portfolio-grid">
+                <div class="proj-card reveal-up delay-1" data-cat="React / Next.js / TypeScript">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=Chartered+Tutor" alt="Chartered Tutor Academy">
+                        <div class="proj-overlay">
+                            <a href="https://charteredtutoracademy.com/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">React • Next.js • TypeScript</span>
+                        <h4>Chartered Tutor Academy</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=ATA+Technologies" alt="ATA Technologies">
-                <div class="portfolio-layer">
-                    <h4>ATA Technologies</h4>
-                    <p>React • Node.js • TypeScript</p>
-                    <a href="https://atatechnologies.pk/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-2" data-cat="React / Node.js / TypeScript">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=ATA+Technologies" alt="ATA Technologies">
+                        <div class="proj-overlay">
+                            <a href="https://atatechnologies.pk/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">React • Node.js • TypeScript</span>
+                        <h4>ATA Technologies</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=Sierra+Pacific" alt="Sierra Pacific Apparel">
-                <div class="portfolio-layer">
-                    <h4>Sierra Pacific Apparel</h4>
-                    <p>Shopify Custom</p>
-                    <a href="https://sierrapacificapparel.com/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-3" data-cat="Shopify Custom">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=Sierra+Pacific" alt="Sierra Pacific Apparel">
+                        <div class="proj-overlay">
+                            <a href="https://sierrapacificapparel.com/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">Shopify Custom Theme</span>
+                        <h4>Sierra Pacific Apparel</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=Aires+Tech" alt="Aires Tech">
-                <div class="portfolio-layer">
-                    <h4>Aires Tech</h4>
-                    <p>Shopify Custom</p>
-                    <a href="https://airestech.com/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-4" data-cat="Shopify Custom">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=Aires+Tech" alt="Aires Tech">
+                        <div class="proj-overlay">
+                            <a href="https://airestech.com/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">Shopify Custom Theme</span>
+                        <h4>Aires Tech</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=Miratica" alt="Miratica">
-                <div class="portfolio-layer">
-                    <h4>Miratica</h4>
-                    <p>Shopify Website</p>
-                    <a href="https://www.miratica.ie/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-1" data-cat="Shopify">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=Miratica" alt="Miratica">
+                        <div class="proj-overlay">
+                            <a href="https://www.miratica.ie/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">Shopify Website</span>
+                        <h4>Miratica</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=HouseCheq" alt="HouseCheq">
-                <div class="portfolio-layer">
-                    <h4>HouseCheq</h4>
-                    <p>WordPress</p>
-                    <a href="https://housecheq.com/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-2" data-cat="WordPress">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=HouseCheq" alt="HouseCheq">
+                        <div class="proj-overlay">
+                            <a href="https://housecheq.com/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">WordPress</span>
+                        <h4>HouseCheq</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=Talent+Services" alt="Talent Services">
-                <div class="portfolio-layer">
-                    <h4>Talent Services UAE</h4>
-                    <p>WordPress</p>
-                    <a href="https://talentservices.ae/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-3" data-cat="WordPress">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=Talent+Services" alt="Talent Services">
+                        <div class="proj-overlay">
+                            <a href="https://talentservices.ae/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">WordPress</span>
+                        <h4>Talent Services UAE</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=EDS+Solution" alt="EDS Solution">
-                <div class="portfolio-layer">
-                    <h4>EDS Solution</h4>
-                    <p>WordPress</p>
-                    <a href="https://edsolution.ie/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-4" data-cat="WordPress">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=EDS+Solution" alt="EDS Solution">
+                        <div class="proj-overlay">
+                            <a href="https://edsolution.ie/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">WordPress</span>
+                        <h4>EDS Solution</h4>
+                    </div>
                 </div>
-            </div>
-            <div class="portfolio-box">
-                <img src="https://placehold.co/600x400/1a1a2e/00eeff?text=Ripken+Foundation" alt="Ripken Foundation">
-                <div class="portfolio-layer">
-                    <h4>Ripken Foundation</h4>
-                    <p>WordPress + Custom Plugin</p>
-                    <a href="https://ripkenfoundation.org/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+                <div class="proj-card reveal-up delay-1" data-cat="WordPress + Custom Plugin">
+                    <div class="proj-img-wrap">
+                        <img src="https://placehold.co/700x450/0a0a0f/39e0ed?text=Ripken+Foundation" alt="Ripken Foundation">
+                        <div class="proj-overlay">
+                            <a href="https://ripkenfoundation.org/" target="_blank" class="proj-visit">
+                                Visit Site <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <span class="proj-cat">WordPress + Custom Plugin</span>
+                        <h4>Ripken Foundation</h4>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CERTIFICATES SECTION -->
+    <!-- ==================== CERTIFICATES ==================== -->
     <section class="certificates" id="certificates">
-    <h2 class="heading reveal">My <span>Certifications</span></h2>
-    <div class="certificates-container reveal">
-        <div class="certificate-card">
-            <div class="certificate-icon">
-                <i class="fa-solid fa-graduation-cap"></i>
-            </div>
-            <div class="certificate-content">
-                <h4>DigiSkills Pakistan</h4>
-                <p>Certified Professional</p>
-                <span class="cert-year">2020</span>
-            </div>
-            <div class="certificate-badge">
-                <i class="fa-solid fa-certificate"></i>
+        <div class="section-inner">
+            <div class="section-label reveal-up">Credentials</div>
+            <h2 class="section-heading reveal-up delay-1">My <em>Certifications</em></h2>
+
+            <div class="certs-grid">
+                <div class="cert-card reveal-up delay-1">
+                    <div class="cert-left">
+                        <div class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h4>DigiSkills Pakistan</h4>
+                        <p>Certified Professional</p>
+                    </div>
+                    <div class="cert-right">
+                        <span class="cert-year">2020</span>
+                        <i class="fa-solid fa-certificate cert-badge"></i>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal-up delay-2">
+                    <div class="cert-left">
+                        <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h4>NAVTACC</h4>
+                        <p>National Vocational Certificate</p>
+                    </div>
+                    <div class="cert-right">
+                        <span class="cert-year">2020–21</span>
+                        <i class="fa-solid fa-certificate cert-badge"></i>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal-up delay-3">
+                    <div class="cert-left">
+                        <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Saylani Mass IT Training</h4>
+                        <p>Web &amp; App Development</p>
+                    </div>
+                    <div class="cert-right">
+                        <span class="cert-year">2018</span>
+                        <i class="fa-solid fa-certificate cert-badge"></i>
+                    </div>
+                </div>
+
+                <div class="cert-card reveal-up delay-4">
+                    <div class="cert-left">
+                        <div class="cert-icon"><i class="fa-solid fa-microchip"></i></div>
+                    </div>
+                    <div class="cert-body">
+                        <h4>Aptech Computer Education</h4>
+                        <p>Software Engineering</p>
+                    </div>
+                    <div class="cert-right">
+                        <span class="cert-year">2017–19</span>
+                        <i class="fa-solid fa-certificate cert-badge"></i>
+                    </div>
+                </div>
             </div>
         </div>
-
-        <div class="certificate-card">
-            <div class="certificate-icon">
-                <i class="fa-solid fa-award"></i>
-            </div>
-            <div class="certificate-content">
-                <h4>NAVTACC</h4>
-                <p>National Vocational Certificate</p>
-                <span class="cert-year">2020 - 2021</span>
-            </div>
-            <div class="certificate-badge">
-                <i class="fa-solid fa-certificate"></i>
-            </div>
-        </div>
-
-        <div class="certificate-card">
-            <div class="certificate-icon">
-                <i class="fa-solid fa-laptop-code"></i>
-            </div>
-            <div class="certificate-content">
-                <h4>Saylani Mass IT Training</h4>
-                <p>Web & App Development</p>
-                <span class="cert-year">2018</span>
-            </div>
-            <div class="certificate-badge">
-                <i class="fa-solid fa-certificate"></i>
-            </div>
-        </div>
-
-        <div class="certificate-card">
-            <div class="certificate-icon">
-                <i class="fa-solid fa-microchip"></i>
-            </div>
-            <div class="certificate-content">
-                <h4>Aptech Computer Education</h4>
-                <p>Software Engineering</p>
-                <span class="cert-year">2017 - 2019</span>
-            </div>
-            <div class="certificate-badge">
-                <i class="fa-solid fa-certificate"></i>
-            </div>
-        </div>
-    </div>
-</section>
-
-    <!-- CONTACT SECTION -->
-    <section class="contact" id="contact">
-        <h2 class="heading reveal">Contact <span>Me</span></h2>
-        <form id="whatsappForm" class="reveal">
-            <div class="input-box">
-                <input type="text" id="name" placeholder="Full Name" required>
-                <input type="email" id="email" placeholder="Email Address">
-            </div>
-            <textarea id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
-            <button type="button" onclick="sendToWhatsapp()" class="btn">Send via WhatsApp</button>
-        </form>
     </section>
 
-    <!-- FOOTER -->
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact" id="contact">
+        <div class="section-inner">
+            <div class="contact-grid">
+                <div class="contact-left reveal-up">
+                    <div class="section-label">Get In Touch</div>
+                    <h2 class="section-heading">Let's work<br><em>together.</em></h2>
+                    <p class="contact-desc">Have a project in mind? Send me a message and let's discuss how we can bring your vision to life.</p>
+                    <div class="contact-links">
+                        <a href="https://wa.me/+923485496769" class="contact-link-item">
+                            <div class="cli-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <span>+92 348 549 6769</span>
+                            </div>
+                        </a>
+                        <a href="https://pk.linkedin.com/in/rasheed-ur-rehman-594275141" class="contact-link-item">
+                            <div class="cli-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <span>rasheed-ur-rehman</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/Rasheed-ur-Rehman" class="contact-link-item">
+                            <div class="cli-icon"><i class="fa-brands fa-github"></i></div>
+                            <div>
+                                <strong>GitHub</strong>
+                                <span>Rasheed-ur-Rehman</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-right reveal-up delay-2">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name <sup>*</sup></label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message <sup>*</sup></label>
+                            <textarea id="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="button" onclick="sendToWhatsapp()" class="btn-primary form-submit">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            Send via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
     <footer class="footer">
-        <p>Copyright &copy; 2024 by Rasheed Ur Rehman | All Rights Reserved.</p>
-        <div class="footer-iconTop"><a href="#home"><i class="fa-solid fa-arrow-up"></i></a></div>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-mark">R</span>
+                    <span class="logo-text">Rasheed<em>.</em></span>
+                </a>
+                <p>Full Stack Developer &amp; Architect</p>
+            </div>
+            <p class="footer-copy">&copy; 2024 Rasheed Ur Rehman. All rights reserved.</p>
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
     </footer>
 
-    <!-- WHATSAPP FLOATING BUTTON -->
-    <a href="https://wa.me/923485496769" target="_blank" class="whatsapp-float">
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/923485496769" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat with me!</span>
     </a>
 
     <script>
-        // MENU TOGGLE - Mobile responsive
-        const menuIcon = document.querySelector('#menu-icon');
-        const navbar = document.querySelector('.navbar');
+    // ── CUSTOM CURSOR ──────────────────────────────────────────────
+    const dot = document.querySelector('.cursor-dot');
+    const ring = document.querySelector('.cursor-ring');
+    let mx = 0, my = 0, rx = 0, ry = 0;
 
-        if (menuIcon) {
-            menuIcon.addEventListener('click', (e) => {
-                e.stopPropagation();
-                menuIcon.classList.toggle('fa-xmark');
-                menuIcon.classList.toggle('fa-bars');
-                navbar.classList.toggle('active');
-            });
+    window.addEventListener('mousemove', e => {
+        mx = e.clientX; my = e.clientY;
+        dot.style.transform = `translate(${mx}px,${my}px)`;
+    });
+
+    function animRing() {
+        rx += (mx - rx) * 0.12;
+        ry += (my - ry) * 0.12;
+        ring.style.transform = `translate(${rx}px,${ry}px)`;
+        requestAnimationFrame(animRing);
+    }
+    animRing();
+
+    document.querySelectorAll('a, button, .proj-card, .service-card, .cert-card').forEach(el => {
+        el.addEventListener('mouseenter', () => { ring.classList.add('ring-hover'); dot.classList.add('dot-hover'); });
+        el.addEventListener('mouseleave', () => { ring.classList.remove('ring-hover'); dot.classList.remove('dot-hover'); });
+    });
+
+    // ── MOBILE MENU ────────────────────────────────────────────────
+    const toggle = document.getElementById('menuToggle');
+    const navbar = document.getElementById('navbar');
+
+    toggle.addEventListener('click', e => {
+        e.stopPropagation();
+        toggle.classList.toggle('open');
+        navbar.classList.toggle('open');
+    });
+
+    navbar.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+            toggle.classList.remove('open');
+            navbar.classList.remove('open');
+        });
+    });
+
+    document.addEventListener('click', e => {
+        if (!toggle.contains(e.target) && !navbar.contains(e.target)) {
+            toggle.classList.remove('open');
+            navbar.classList.remove('open');
         }
+    });
 
-        // Close menu when link clicked
-        if (navbar) {
-            navbar.querySelectorAll('a').forEach(link => {
-                link.addEventListener('click', () => {
-                    if (menuIcon) {
-                        menuIcon.classList.remove('fa-xmark');
-                        menuIcon.classList.add('fa-bars');
-                    }
-                    navbar.classList.remove('active');
-                });
-            });
-        }
+    // ── HEADER SCROLL ──────────────────────────────────────────────
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+        header.classList.toggle('scrolled', window.scrollY > 60);
+    });
 
-        // Close menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (menuIcon && navbar && !menuIcon.contains(e.target) && !navbar.contains(e.target)) {
-                menuIcon.classList.remove('fa-xmark');
-                menuIcon.classList.add('fa-bars');
-                navbar.classList.remove('active');
+    // ── ACTIVE NAV ─────────────────────────────────────────────────
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    const navObs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                navLinks.forEach(l => l.classList.remove('active'));
+                const link = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+                if (link) link.classList.add('active');
             }
         });
+    }, { rootMargin: '-40% 0px -55% 0px' });
 
-        // ACTIVE NAVIGATION on scroll
-        const sections = document.querySelectorAll('section[id]');
-        const navLinks = document.querySelectorAll('.navbar a');
+    sections.forEach(s => navObs.observe(s));
 
-        window.addEventListener('scroll', () => {
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 150;
-                if (window.scrollY >= sectionTop) current = section.getAttribute('id');
-            });
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === '#' + current) link.classList.add('active');
-            });
+    // ── REVEAL ANIMATIONS ─────────────────────────────────────────
+    const revealObs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
         });
+    }, { threshold: 0.12 });
 
-        // REVEAL ANIMATION on scroll + SKILLS PROGRESS BAR
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    if (entry.target.classList.contains('skills-container') || entry.target.closest('.skills')) {
-                        document.querySelectorAll('.progress').forEach(bar => {
-                            const width = bar.getAttribute('data-width');
-                            if (width && bar.style.width !== width) {
-                                bar.style.width = width;
-                            }
-                        });
-                    }
-                }
-            });
-        }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal-up, .reveal-right').forEach(el => revealObs.observe(el));
 
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        // Also trigger skills when skills section becomes visible
-        const skillsSection = document.querySelector('#skills');
-        if (skillsSection) {
-            const skillsObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        document.querySelectorAll('.progress').forEach(bar => {
-                            const width = bar.getAttribute('data-width');
-                            if (width && bar.style.width !== width) {
-                                bar.style.width = width;
-                            }
-                        });
-                    }
+    // ── SKILL BARS ─────────────────────────────────────────────────
+    const skillObs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.querySelectorAll('.skill-fill').forEach(bar => {
+                    bar.style.width = bar.dataset.w + '%';
                 });
-            }, { threshold: 0.2 });
-            skillsObserver.observe(skillsSection);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.skills-col').forEach(col => skillObs.observe(col));
+
+    // ── WHATSAPP FORM ──────────────────────────────────────────────
+    function sendToWhatsapp() {
+        const number = "923485496769";
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        if (!name || !message) {
+            alert("Please fill in your Name and Message.");
+            return;
         }
 
-        // WHATSAPP SEND FUNCTION
-        function sendToWhatsapp() {
-            const myNumber = "923485496769";
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-            
-            if (!name || !message) {
-                alert("Please enter your Name and Message!");
-                return;
-            }
-            
-            let fullMessage = `*Name:* ${name}%0a`;
-            if (email) fullMessage += `*Email:* ${email}%0a`;
-            fullMessage += `*Message:* ${message}`;
-            
-            const url = "https://wa.me/" + myNumber + "?text=" + fullMessage;
-            window.open(url, '_blank').focus();
-        }
+        let txt = `*Name:* ${name}%0a`;
+        if (email) txt += `*Email:* ${email}%0a`;
+        txt += `*Message:* ${message}`;
+
+        window.open(`https://wa.me/${number}?text=${txt}`, '_blank');
+    }
     </script>
 </body>
 </html>
